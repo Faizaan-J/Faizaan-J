@@ -1,5 +1,5 @@
-# Hello 👋
-# 👋 [SALAMALIKUM ALIKUMSALAMMMMMM](https://www.youtube.com/shorts/oxpmOP96sMo?feature=share)
+# Hello 👋 
+# السلام عليكم 👋
 # হ্যালো👋
 ---
 
